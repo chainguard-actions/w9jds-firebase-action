@@ -42,6 +42,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v15.37.0 | [`v15.37.0`](https://github.com/chainguard-actions/w9jds-firebase-action/tree/v15.37.0) | [`e019723`](https://github.com/w9jds/firebase-action/commit/e01972352bce28ca4658ce13d6abefd26053a4e2) | [`HARDENING.md`](https://github.com/chainguard-actions/w9jds-firebase-action/blob/v15.37.0/HARDENING.md) |
 | v15.38.1 | [`v15.38.1`](https://github.com/chainguard-actions/w9jds-firebase-action/tree/v15.38.1) | [`5d30251`](https://github.com/w9jds/firebase-action/commit/5d30251879026556aabf6fdf67a0d3fa5eebb440) | [`HARDENING.md`](https://github.com/chainguard-actions/w9jds-firebase-action/blob/v15.38.1/HARDENING.md) |
 | v15.39.0 | [`v15.39.0`](https://github.com/chainguard-actions/w9jds-firebase-action/tree/v15.39.0) | [`13470c2`](https://github.com/w9jds/firebase-action/commit/13470c253db8ececabfa3f5529a04ca3a8886373) | [`HARDENING.md`](https://github.com/chainguard-actions/w9jds-firebase-action/blob/v15.39.0/HARDENING.md) |
+| v15.40.0 | [`v15.40.0`](https://github.com/chainguard-actions/w9jds-firebase-action/tree/v15.40.0) | [`e4858a5`](https://github.com/w9jds/firebase-action/commit/e4858a50087e63ea18ef9926e75b70bc1a1cf479) | [`HARDENING.md`](https://github.com/chainguard-actions/w9jds-firebase-action/blob/v15.40.0/HARDENING.md) |
 
 ## Privacy
 
